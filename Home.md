@@ -1,3 +1,5 @@
+#Table of Contents
+
 #### Getting started
 * [Home](https://github.com/eellak/gsoc2019-anonymization/wiki)
 
