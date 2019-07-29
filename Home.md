@@ -5,7 +5,7 @@
 
   * Installation
 
-  * Example of Usage
+  * [Example of Usage](https://github.com/eellak/gsoc2019-anonymization/wiki/Example-of-Usage)
 
 
 * Web GUI
