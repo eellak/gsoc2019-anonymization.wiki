@@ -28,7 +28,7 @@ You can **turn off** a pattern by simply setting `"active": "False"`.
 
 You can always add your own regular expressions by turning on _custom_regex_.
 
-After setting `"active": "True"` the parser will search for any given pattern.
+After setting `"active": "True"`, the parser will search for any given pattern inside `"pattern": {}`.
 
 For example if you want to anonymize emails, you can add:
 
