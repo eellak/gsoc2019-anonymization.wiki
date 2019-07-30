@@ -8,10 +8,6 @@
 
   _Contains names of regional units in Greek._
 
-* **male_and_female_names.txt**
-
-  _Contains over 2000 Greek male and female names._
-
 * **nomoi.csv**
 
   _Contains names of counties in Greek._
@@ -19,6 +15,10 @@
 * **odoi.csv**
 
   _Contains names of streets in Greek._
+
+* **male_and_female_names.txt**
+
+  _Contains over 2000 Greek male and female names._
 
 * **safewords.csv**
 
