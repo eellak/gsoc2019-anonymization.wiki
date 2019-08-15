@@ -21,3 +21,5 @@
   * Example of Usage
 
 * LibreOffice Extension
+
+  * [Installation](https://github.com/eellak/gsoc2019-anonymization/wiki/LibreOffice-Extension-Installation)
