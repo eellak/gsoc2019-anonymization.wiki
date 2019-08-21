@@ -1,5 +1,5 @@
 ## Installation
-A script named [setup_libreoffice_extension](https://github.com/eellak/gsoc2019-anonymization/blob/master/libreoffice-extension/setup_libreoffice_extension) is made to automate this process.
+A script named [setup_libreoffice_extension](https://github.com/eellak/gsoc2019-anonymization/blob/master/libreoffice-extension/setup_libreoffice_extension.sh) is made to automate this process.
 
 Run the script to install the extension.
 
