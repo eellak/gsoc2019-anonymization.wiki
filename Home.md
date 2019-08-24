@@ -6,7 +6,7 @@
 
   * [Installation](./Anonymizer-Installation)
   
-  * [How it Works](./How-it-Works)
+  * [How Does It Work](./How-does-it-work)
 
   * [Extra Files](./Data)
 
