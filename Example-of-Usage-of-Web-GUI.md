@@ -8,6 +8,8 @@ Home is the page where user can upload his files.
 
 Upload files by simply clicking **Choose Files**, selecting multiple files and the clicking **Upload**.
 
+![Home Page](example_images/web-gui/home-page.png)
+
 ### **Files**
 
 Files is the page where user can see all his uploaded documents.
