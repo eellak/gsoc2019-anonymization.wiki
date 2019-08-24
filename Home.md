@@ -15,7 +15,7 @@
 
   * [Installation](./Web-GUI-Installation)
 
-  * [Example of Usage](./Example-of-Usage-of-Web-GUI)
+  * [How to Use](./How-to-use-Web-GUI)
 
 * [**LibreOffice Extension**](./How-does-the-LibreOffice-Extension-work)
 
