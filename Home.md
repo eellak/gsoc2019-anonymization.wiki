@@ -2,7 +2,7 @@
 
 #### Getting started
 
-* Anonymizer
+* **Anonymizer**
 
   * [Installation](./Anonymizer-Installation)
 
@@ -13,12 +13,14 @@
   * [Extra Files](./Data)
 
 
-* Web GUI
+* **Web GUI**
 
   * Installation
 
   * Example of Usage
 
-* LibreOffice Extension
+* [**LibreOffice Extension**](./What-does-this-LibreOffice-Extension-do)
 
   * [Installation](./LibreOffice-Extension-Installation)
+
+  
