@@ -1,7 +1,6 @@
 # Table of Contents
 
 #### Getting started
-* [Home](.)
 
 * Anonymizer
 
