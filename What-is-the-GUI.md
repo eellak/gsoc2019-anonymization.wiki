@@ -4,11 +4,14 @@ User can upload files to the page.
 
 Each file is stored and can be easily anonymized.
 
+After anonymization, user can download the edited files.
+
+
 The interface provides the following services:
 
 *  **Anonymization of multiple files** (_.odt or .txt_).
 
-   The anonymizer service uses the basic patterns to anonymize the file.
+   The anonymizer service uses the basic [patterns](../anonymizer/patterns.json) to anonymize the file.
 
 * **User Dictionary**
 
