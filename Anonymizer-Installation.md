@@ -1,4 +1,4 @@
-## How to install the anonymizer
+### How to install the anonymizer
 
 First of all you have to enter the __gsoc2019-anonymization__ folder via terminal.
 
