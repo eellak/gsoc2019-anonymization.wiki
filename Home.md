@@ -5,13 +5,13 @@
 
 * Anonymizer
 
-  * [Installation](../Anonymizer-Installation)
+  * [Installation](./Anonymizer-Installation)
 
-  * [Example of Usage](../Example-of-Usage)
+  * [Example of Usage](./Example-of-Usage)
   
-  * [How it Works](../How-it-Works)
+  * [How it Works](./How-it-Works)
 
-  * [Extra Files](../Data)
+  * [Extra Files](./Data)
 
 
 * Web GUI
@@ -22,4 +22,4 @@
 
 * LibreOffice Extension
 
-  * [Installation](https://github.com/eellak/gsoc2019-anonymization/wiki/LibreOffice-Extension-Installation)
+  * [Installation](./LibreOffice-Extension-Installation)
