@@ -1,26 +1,26 @@
-First of all start the server as explained in [installation]().
+##### First of all start the server as explained in [installation]().
 
 ## The navigation contains 3 sections.
 
-* **Home**
+### **Home**
 
-    Home is the page where user can upload his files.
+Home is the page where user can upload his files.
 
-    Upload files by simply clicking **Choose Files**, selecting multiple files and the clicking **Upload**.
+Upload files by simply clicking **Choose Files**, selecting multiple files and the clicking **Upload**.
 
-* **Files**
+### **Files**
 
-    Files is the page where user can see all his uploaded documents.
+Files is the page where user can see all his uploaded documents.
 
-    In the same page under the documents, user can see and delete words from user dictionary. 
+In the same page under the documents, user can see and delete words from user dictionary. 
 
-* **About**
+### **About**
 
-    About is the page containing information about the service.
+About is the page containing information about the service.
 
 ## Files Page explained
 
-Files Page in divided into two sections, documents and user dictionary words.
+##### Files Page in divided into two sections, documents and user dictionary words.
 
 ### Documents 
 
