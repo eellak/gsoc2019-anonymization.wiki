@@ -11,7 +11,7 @@
   * [Extra Files](./Data)
 
 
-* **Web GUI**
+* [**Web GUI**](./What-is-the-GUI)
 
   * Installation
 
