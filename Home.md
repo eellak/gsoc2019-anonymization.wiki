@@ -19,7 +19,7 @@
 
   * Example of Usage
 
-* [**LibreOffice Extension**](./What-does-this-LibreOffice-Extension-do)
+* [**LibreOffice Extension**](./How-does-the-LibreOffice-Extension-work)
 
   * [Installation](./LibreOffice-Extension-Installation)
 
