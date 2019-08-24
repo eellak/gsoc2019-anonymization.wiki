@@ -8,7 +8,7 @@ Home is the page where user can upload his files.
 
 Upload files by simply clicking **Choose Files**, selecting multiple files and the clicking **Upload**.
 
-![Home Page](example_images/web-gui/home-page.png)
+![Home Page](https://github.com/eellak/gsoc2019-anonymization/blob/master/example_images/web-gui/home-page.png)
 
 ### **Files**
 
