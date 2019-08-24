@@ -1,6 +1,6 @@
 ### This extension aims to integrate the anonymizer service into LibreOffice.
 
-All functions created for the anonymizer run as macros into libreoffice.
+All functions created for the anonymizer run as **macros** into libreoffice.
 
 The extension contains the following macros:
 
