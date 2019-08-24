@@ -68,15 +68,15 @@ This is the path of the anonymized output file.
 ### method 
 This is the method used for anonymization. It contains an array with 3 items.
 
-1. Strict 
+1. `'strict'`. 
 
-2. A char indicating the char that should replace any anonymized words
+2. A char indicating the char that should replace any anonymized words.
 
-3. A number as length if user needs a specific length of symbols for replacement, or True if user wants the length to be equal to the originals word's length.
+3. A number as length if user needs a specific length of symbols for replacement, or `'True'` if user wants the length to be equal to the originals word's length.
 
 ### verbose
-If True the service prints on terminal all entities identified.
+If `True` the service prints on terminal all entities identified.
 ### words_array
 A array of words that will be anonymized in document. All words are given by the user manually, therefore giving a flexibility to the service.
 ### quick
-If True, service runs only searching for words in `words_array`.
+If True`, service runs only searching for words in `words_array`.
