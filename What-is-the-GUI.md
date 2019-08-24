@@ -4,7 +4,7 @@ User can upload files to the page.
 
 Each file is stored and can be easily anonymized.
 
-The page provides the following services:
+The interface provides the following services:
 
 *  **Anonymization of multiple files** (_.odt or .txt_).
 
@@ -14,7 +14,7 @@ The page provides the following services:
 
    User can select any word in any text and add it to his dictionary.
 
-   Whenever this word is detected it will be automatically anonymized in all files.
+   Whenever these words are detected they will be automatically anonymized in all files.
 
 * **Editing the Words in User Dictionary**.
 
