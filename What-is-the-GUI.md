@@ -27,3 +27,7 @@ The interface provides the following services:
 * **Editing the Words in File Dictionary**
   
    User can delete the words anonymized in this text.
+
+* **Download** 
+
+    User can finally download any document.
