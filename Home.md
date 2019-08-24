@@ -2,11 +2,9 @@
 
 #### Getting started
 
-* **Anonymizer**
+* [**Anonymizer**](./How-does-the-anonymizer-work)
 
   * [Installation](./Anonymizer-Installation)
-
-  * [Example of Usage](./Example-of-Usage)
   
   * [How it Works](./How-it-Works)
 
