@@ -61,12 +61,12 @@ On the top right corner, there are 4 buttons.
 #### Anonymize word ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 By clicking this button, any selected text copied is added to a **list**.
 
-#### Update Text
+#### Update Text ![#0cac19](https://placehold.it/15/0cac19/000000?text=+)
 By clicking this button, all words that where added to the **list** since the last time are anonymized **IN THIS SPECIFIED DOCUMENT**.
 
-#### Update User Dictionary
+#### Update User Dictionary ![#1362a3](https://placehold.it/15/1362a3/000000?text=+)
 By clicking this button, all words that where added to the **list** since the last time are added to the user dictionary and therefore are anonymized later on all documents that are or will be uploaded.
 
-#### Delete Words
+#### Delete Words ![#cfb624](https://placehold.it/15/cfb624/000000?text=+)
 By clicking this button, all selected words which are in the **list** are removed from the list and the list becomes empty.
 
