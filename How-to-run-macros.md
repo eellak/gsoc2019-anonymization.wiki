@@ -1,5 +1,3 @@
-## All functions created for the anonymizer run as macros into libreoffice.
-
 ### Where do I find and execute a macro?
 
 
