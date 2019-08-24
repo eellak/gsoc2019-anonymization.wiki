@@ -1,4 +1,4 @@
-##### First of all start the server as explained in [installation]().
+##### First of all start the server as explained in [Installation]().
 
 ## The navigation contains 3 sections.
 
