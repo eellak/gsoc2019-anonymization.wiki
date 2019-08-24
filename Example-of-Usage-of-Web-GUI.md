@@ -70,3 +70,11 @@ All words that where added to the **list** since the last time are added to the 
 #### Delete Words ![#cfb624](https://placehold.it/15/cfb624/000000?text=+)
 All selected words which are in the **list** are removed from the list and the list becomes empty.
 
+### Preview Mode
+There are 2 available modes to preview the document on which you are currently working on.
+#### Side to Side 
+In this mode the screen is splitted in half. In the left side you can see the original document while in the right side the anonymized. 
+#### Focus
+In this mode the anonymized document takes up the whole screen making it easier for the reader to focus on reading.
+
+##### By default side to side mode is enabled.
