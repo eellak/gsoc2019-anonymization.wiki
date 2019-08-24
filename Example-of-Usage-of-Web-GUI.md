@@ -23,6 +23,8 @@ In the same page under the documents, user can see and delete words from user di
 ### **About**
 
 About is the page containing information about the service.
+***
+
 
 ## Files Page explained
 
@@ -39,3 +41,32 @@ About is the page containing information about the service.
 * **Word** previewing of the word in the dictionary.
 
 * **Delete** deleting the word from the user dictionary
+
+## Preview Page
+
+This is the page where the user can see the anonymized document and proceed to further anonymization.
+
+On the top left corner user can choose the [preview mode](Example-of-Usage-of-Web-GUI#Preview-Mode).
+
+### Anonymizing manually words
+
+The whole functionality of the service lies in the preview page.
+
+Here, user can select words from the previewed document and anonymize them manually.
+
+![Preview Top](https://github.com/eellak/gsoc2019-anonymization/blob/master/example_images/web-gui/preview-top.png) 
+
+On the top right corner, there are 4 buttons.
+
+#### Anonymize word ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+By clicking this button, any selected text copied is added to a **list**.
+
+#### Update Text
+By clicking this button, all words that where added to the **list** since the last time are anonymized **IN THIS SPECIFIED DOCUMENT**.
+
+#### Update User Dictionary
+By clicking this button, all words that where added to the **list** since the last time are added to the user dictionary and therefore are anonymized later on all documents that are or will be uploaded.
+
+#### Delete Words
+By clicking this button, all selected words which are in the **list** are removed from the list and the list becomes empty.
+
