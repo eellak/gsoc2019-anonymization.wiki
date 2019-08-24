@@ -23,7 +23,7 @@ python3 -m anonymizer
 ```
 
 
-#### Defaults
+#### Default
 
 ```
 python3 -m anonymizer -i testfile.odt -o testfile_anonymized.odt -m s/*/True -p anonymizer/patterns.json
