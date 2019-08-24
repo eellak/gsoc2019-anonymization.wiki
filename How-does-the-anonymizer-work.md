@@ -79,4 +79,4 @@ If `True` the service prints on terminal all entities identified.
 ### words_array
 A array of words that will be anonymized in document. All words are given by the user manually, therefore giving a flexibility to the service.
 ### quick
-If True`, service runs only searching for words in `words_array`.
+If `True`, service runs only searching for words in `words_array`.
