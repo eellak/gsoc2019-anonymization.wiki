@@ -1,17 +1,17 @@
 # Table of Contents
 
 #### Getting started
-* [Home](https://github.com/eellak/gsoc2019-anonymization/wiki)
+* [Home](.)
 
 * Anonymizer
 
-  * Installation
+  * [Installation](../Anonymizer-Installation)
 
-  * [Example of Usage](https://github.com/eellak/gsoc2019-anonymization/wiki/Example-of-Usage)
+  * [Example of Usage](../Example-of-Usage)
   
-  * [How it Works](https://github.com/eellak/gsoc2019-anonymization/wiki/How-it-Works)
+  * [How it Works](../How-it-Works)
 
-  * [Extra Files](https://github.com/eellak/gsoc2019-anonymization/wiki/Data)
+  * [Extra Files](../Data)
 
 
 * Web GUI
