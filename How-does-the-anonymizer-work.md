@@ -45,3 +45,38 @@ python3 -m anonymizer -i testfile.odt -o testfile_anonymized.odt -m s/*/True -p 
 - w: If typed the parser expects a string with words separated by commas (,). Each word is anonymized in the text, adding         flexibility to the service. Therefore the user can anonymize words that may not have been identified by default.
 - q: If typed, quick mode is on. In quick mode the service only searches for entities given by user through the -w input. This is useful in cases where a text has already been parsed and user wants to anonymize additional entities.
 
+## Anonymizer as Package
+
+The main function that the service makes use of is `find_entities()`.
+
+The function takes the following arguments:
+```
+find_entities(ifile,
+              ofile,
+              method=['strict', "*", "True"],
+              patterns_file='patterns.json',
+              verbose=False,
+              words_array=[],
+              quick=False):
+```
+### ifile
+This is the path of the file given as input.
+
+### ofile
+This is the path of the anonymized output file.
+
+### method 
+This is the method used for anonymization. It contains an array with 3 items.
+
+1. Strict 
+
+2. A char indicating the char that should replace any anonymized words
+
+3. A number as length if user needs a specific length of symbols for replacement, or True if user wants the length to be equal to the originals word's length.
+
+### verbose
+If True the service prints on terminal all entities identified.
+### words_array
+A array of words that will be anonymized in document. All words are given by the user manually, therefore giving a flexibility to the service.
+### quick
+If True, service runs only searching for words in `words_array`.
