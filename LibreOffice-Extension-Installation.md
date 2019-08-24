@@ -25,5 +25,5 @@ Click **OK**.
 ***
 
 ### What does the script do 
-In order all macros to be visible for libreoffice you should copy the _anonymizer_extension.py_ to the following path: _/usr/lib/libreoffice/share/Scripts/python/_ .
+In order all macros to be visible for libreoffice you should copy the _anonymizer_extension.py_ to the following path: _/usr/lib/libreoffice/share/Scripts/python/_ . In order to write to _/usr/...._ sudo access is required.
 
