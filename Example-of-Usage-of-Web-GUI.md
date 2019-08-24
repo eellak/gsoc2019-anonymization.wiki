@@ -32,7 +32,7 @@ About is the page containing information about the service.
 
 ### Documents 
 
-* **Preview** will anonymize the file enabling further editing.
+* [**Preview**](Example-of-Usage-of-Web-GUI#Preview-Page) will anonymize the file enabling further editing.
 
 * **Download** will download the document anonymized.
 
