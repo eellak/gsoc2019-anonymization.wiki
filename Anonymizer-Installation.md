@@ -1,4 +1,10 @@
-### How to install the anonymizer package
+## How to install the anonymizer package
+
+### Prerequisites
+
+* Python 3.6 or later
+
+### Installation
 
 1. **Clone the repository**
 
