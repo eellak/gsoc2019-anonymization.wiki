@@ -1,11 +1,15 @@
 ## Installation
 
-#### Install the macros
+### Prerequisites
+* Python 3.6 or later
+* LibreOffice 6 or later
+
+### Install the macros
 A bash script named [setup_libreoffice_extension.sh](https://github.com/eellak/gsoc2019-anonymization/blob/master/libreoffice-extension/setup_libreoffice_extension.sh) is made to automate this process.
 
 Run the script with `sudo` to install the extension.
 
-#### Setup Reload Shorcut
+### Setup Reload Shorcut
 
 Open libreoffice.
 
