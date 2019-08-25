@@ -6,7 +6,7 @@
 
   * [Installation](./Anonymizer-Installation)
   
-  * [How Does It Work](./How-does-it-work)
+  * [Patterns and Regular Expressions](./Patterns-and-Regular-Expressions)
 
   * [Extra Files](./Data)
 
