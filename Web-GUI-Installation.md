@@ -1,10 +1,27 @@
-### How to install and start the server
-First of all you have to enter **gsoc2019-anonymization** folder via terminal.
+## How to install and start the server
+### Prerequisites
 
-Update all pip packages by running `pip3 install -r requirments.txt`.
+* Python 3.6 or later
+* pip3
 
-Enter the **src** folder by running `cd src`.
+### Installation
 
-Simply run `python3 manage.py runserver --insecure` .
+1. **Clone the repository**
+
+    `git clone https://github.com/eellak/gsoc2019-anonymization.git`
+
+2. **Install the requirments**
+
+    ```
+    cd gsoc2019-anonymization
+    pip3 install -r requirments.txt
+    ```  
+
+3. **Start the server**
+
+    ```
+    cd src
+    python3 manage.py runserver --insecure
+    ```
 
 Now by default django serves at [http://127.0.0.1:8000](http://127.0.0.1:8000/home/) .
