@@ -11,6 +11,8 @@ Open libreoffice.
 
 Go to **Tools** -> **Customize** -> **Keyboard** .
 
+On the top right corner, select **LibreOffice**.
+
 Type **Shift + F7**. Alternatively scroll down until you see the shortcut key **Shift + F7**. Select it.
 
 In the search box under Functions type **Reload** (_Do not press enter otherwise the pop-up window will close_).
