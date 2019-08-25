@@ -4,21 +4,22 @@
 
 ### **Home**
 
+![Home Page](https://github.com/eellak/gsoc2019-anonymization/blob/master/example_images/web-gui/home-page.png)
+
 Home is the page where user can upload his files.
 
 Upload files by simply clicking **Choose Files**, selecting multiple files and the clicking **Upload**.
 
-![Home Page](https://github.com/eellak/gsoc2019-anonymization/blob/master/example_images/web-gui/home-page.png)
-
 ### **Files**
 
+![Files Page](https://github.com/eellak/gsoc2019-anonymization/blob/master/example_images/web-gui/list.png)
 Files is the page where user can see all his uploaded documents.
 
 In the same page under the documents, user can see and delete words from user dictionary. 
 
 [More details](./How-to-use-Web-GUI#files-page-explained) follow down below.
 
-![Files Page](https://github.com/eellak/gsoc2019-anonymization/blob/master/example_images/web-gui/list.png)
+
 
 ### **About**
 
