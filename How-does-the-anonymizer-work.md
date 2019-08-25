@@ -34,7 +34,7 @@ A array of words that will be anonymized in document. All words are given by the
 ### quick
 If `True`, service runs only searching for words in `words_array`.
 
-## Usage
+## Anonymizer as Python Module
 
 #### Syntax
 
