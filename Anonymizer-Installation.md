@@ -8,14 +8,22 @@
 
 1. **Clone the repository**
 
-    `git clone https://github.com/eellak/gsoc2019-anonymization.git`
+    ```
+    git clone https://github.com/eellak/gsoc2019-anonymization.git
+    ```
 
-2. **Install the package**
+2. **Install the requirments**
 
     ```
     cd gsoc2019-anonymization
+    pip3 install -r requirements_as_package.txt
+    ```
+
+3. **Install the package**
+
+    ```
     pip3 install --user dist/anonymizer-0.1.0.tar.gz
     ```  
 
 
-3. **After a successful installation, the anonymization service can be imported in any python script just by adding** `import anonymizer`.
+4. **After a successful installation, the anonymization service can be imported in any python script just by adding** `import anonymizer`.
