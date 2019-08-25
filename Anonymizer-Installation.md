@@ -1,7 +1,15 @@
-### How to install the anonymizer
+### How to install the anonymizer package
 
-First of all you have to enter __gsoc2019-anonymization__ folder via terminal.
+1. **Clone the repository**
 
-Then run `pip3 install --user dist/anonymizer-0.1.0.tar.gz`  .
+    `git clone https://github.com/eellak/gsoc2019-anonymization.git`
 
-After a successful installation, the anonymization service can be imported in any python script just by adding `import anonymizer`.
+2. **Install the requirments**
+
+    ```
+    cd gsoc2019-anonymization
+    pip3 install --user dist/anonymizer-0.1.0.tar.gz
+    ```  
+
+
+3. **After a successful installation, the anonymization service can be imported in any python script just by adding** `import anonymizer`.
