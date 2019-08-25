@@ -16,7 +16,7 @@ Files is the page where user can see all his uploaded documents.
 
 In the same page under the documents, user can see and delete words from user dictionary. 
 
-[More details](./Example-of-Usage-of-Web-GUI#files-page-explained) follow down below.
+[More details](./How-to-use-Web-GUI#files-page-explained) follow down below.
 
 ![Files Page](https://github.com/eellak/gsoc2019-anonymization/blob/master/example_images/web-gui/list.png)
 
@@ -32,7 +32,7 @@ About is the page containing information about the service.
 
 ### Documents 
 
-* [**Preview**](Example-of-Usage-of-Web-GUI#Preview-Page) will anonymize the file enabling further editing.
+* [**Preview**](How-to-use-Web-GUI#Preview-Page) will anonymize the file enabling further editing.
 
 * **Download** will download the document anonymized.
 
@@ -46,7 +46,7 @@ About is the page containing information about the service.
 
 This is the page where the user can see the anonymized document and proceed to further anonymization.
 
-On the top left corner user can choose the [preview mode](Example-of-Usage-of-Web-GUI#Preview-Mode).
+On the top left corner user can choose the [preview mode](How-to-use-Web-GUI#Preview-Mode).
 
 ### Anonymizing manually words
 
