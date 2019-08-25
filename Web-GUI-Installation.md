@@ -8,7 +8,9 @@
 
 1. **Clone the repository**
 
-    `git clone https://github.com/eellak/gsoc2019-anonymization.git`
+    ```
+    git clone https://github.com/eellak/gsoc2019-anonymization.git
+    ```
 
 2. **Install the requirments**
 
