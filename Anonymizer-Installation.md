@@ -10,7 +10,7 @@
 
     `git clone https://github.com/eellak/gsoc2019-anonymization.git`
 
-2. **Install the requirments**
+2. **Install the package**
 
     ```
     cd gsoc2019-anonymization
