@@ -57,7 +57,7 @@ find_entities(ifile,
               patterns_file='patterns.json',
               verbose=False,
               words_array=[],
-              quick=False):
+              quick=False)
 ```
 ### ifile
 This is the path of the file given as input.
