@@ -9,6 +9,11 @@ A bash script named [setup_libreoffice_extension.sh](https://github.com/eellak/g
 
 Run the script with `sudo` to install the extension.
 
+```
+cd libreoffice-extension
+sudo ./setup_libreoffice_extension.sh
+```
+
 ### Setup Reload Shorcut
 
 Open libreoffice.
