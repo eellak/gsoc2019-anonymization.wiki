@@ -1,11 +1,17 @@
 ## Anonymizer as Package
 
-The main function that the service makes use of is `find_entities()`.
+The main function that implements the whole service's funtionality is `find_entities()`.
+
+You can import `find_entities()` by simply typing:
+
+```
+from anonymizer.anonymize import find_entities
+```
 
 The function takes the following arguments:
 ```
 find_entities(ifile,
-              ofile,
+              ofile=None,
               method=['strict', "*", "True"],
               patterns_file='patterns.json',
               verbose=False,
@@ -17,6 +23,8 @@ This is the path of the file given as input.
 
 ### ofile
 This is the path of the anonymized output file.
+
+By default, ofile = ifile + '_anonymized' + (_extension_name_of_the_original_file_).
 
 ### method 
 This is the method used for anonymization. It contains an array with 3 items.
