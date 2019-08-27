@@ -2,12 +2,22 @@
 
 ### Prerequisites
 * Python 3.6 or later
-* LibreOffice 6 or later
+* LibreOffice 6 
+
+    Make sure that LibreOffice is installed via: `sudo apt-get install libreoffice` (**NOT** via `snap`).
+
+    For help on installation you can check [this article](http://tipsonubuntu.com/2018/08/11/install-libreoffice-6-1-ubuntu-18-04-16-04/) on the paragraph `How to Install LibreOffice 6.1 via PPA in Ubuntu`
+
+### Install the anonymizer package
+Check the [installation guide](Anonymizer-Installation).
+
+### Install the requirements
+```
+pip3 install -r requirements_libreoffice.txt
+```
 
 ### Install the macros
 A bash script named [setup_libreoffice_extension.sh](https://github.com/eellak/gsoc2019-anonymization/blob/master/libreoffice-extension/setup_libreoffice_extension.sh) is made to automate this process.
-
-Run the script with `sudo` to install the extension.
 
 ```
 cd libreoffice-extension
@@ -16,7 +26,7 @@ sudo ./setup_libreoffice_extension.sh
 
 ### Setup Reload Shorcut
 
-Open libreoffice.
+Open **LibreOffice**.
 
 Go to **Tools** -> **Customize** -> **Keyboard** .
 
@@ -31,10 +41,3 @@ Wait until you see **Reload** under Function box and click on it.
 Click on the button **Modify**.
 
 Click **OK**.
-
-
-***
-
-### What does the script do 
-In order all macros to be visible for libreoffice you should copy the _anonymizer_extension.py_ to the following path: _/usr/lib/libreoffice/share/Scripts/python/_ . In order to write to _/usr/...._ sudo access is required.
-
