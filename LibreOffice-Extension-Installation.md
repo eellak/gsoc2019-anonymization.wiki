@@ -4,11 +4,11 @@
 * Python 3.6 or later
 * LibreOffice 6 
 
-    Make sure that LibreOffice is installed via:
+    Make sure that LibreOffice is installed via: `sudo apt-get install libreoffice` .
+    
+    **Caution**: If LibreOffice is installed via `snap` this extension will not work.
 
-    `sudo apt-get install libreoffice` (**NOT** via `snap`).
-
-    For help on installation you can check [this article](http://tipsonubuntu.com/2018/08/11/install-libreoffice-6-1-ubuntu-18-04-16-04/) explaining `How to Install LibreOffice 6.1 via PPA in Ubuntu`
+    For help on installation you can check [this article](http://tipsonubuntu.com/2018/08/11/install-libreoffice-6-1-ubuntu-18-04-16-04/) explaining `How to Install LibreOffice 6.1 via PPA in Ubuntu` .
 
 ### Installation
 
@@ -29,7 +29,7 @@
     sudo ./setup_libreoffice_extension.sh
     ```
 
-4. **Setup Reload Shorcut**
+4. **Setup Reload Shortcut**
 
     Open **LibreOffice**.
 
