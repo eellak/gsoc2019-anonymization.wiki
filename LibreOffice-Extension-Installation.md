@@ -4,40 +4,42 @@
 * Python 3.6 or later
 * LibreOffice 6 
 
-    Make sure that LibreOffice is installed via: `sudo apt-get install libreoffice` (**NOT** via `snap`).
+    Make sure that LibreOffice is installed via:
 
-    For help on installation you can check [this article](http://tipsonubuntu.com/2018/08/11/install-libreoffice-6-1-ubuntu-18-04-16-04/) on the paragraph `How to Install LibreOffice 6.1 via PPA in Ubuntu`
+    `sudo apt-get install libreoffice` (**NOT** via `snap`).
 
-### Install the anonymizer package
-Check the [installation guide](Anonymizer-Installation).
+    For help on installation you can check [this article](http://tipsonubuntu.com/2018/08/11/install-libreoffice-6-1-ubuntu-18-04-16-04/) explaining `How to Install LibreOffice 6.1 via PPA in Ubuntu`
 
-### Install the requirements
-```
-pip3 install -r requirements_libreoffice.txt
-```
+1. **Install the anonymizer package** _(Skip if it is already installed)_
 
-### Install the macros
-A bash script named [setup_libreoffice_extension.sh](https://github.com/eellak/gsoc2019-anonymization/blob/master/libreoffice-extension/setup_libreoffice_extension.sh) is made to automate this process.
+    Check the [installation guide](Anonymizer-Installation).
 
-```
-cd libreoffice-extension
-sudo ./setup_libreoffice_extension.sh
-```
+2. **Install the requirements**
+    ```
+    pip3 install -r requirements_libreoffice.txt
+    ```
 
-### Setup Reload Shorcut
+3. **Install the macros**
 
-Open **LibreOffice**.
+    ```
+    cd libreoffice-extension
+    sudo ./setup_libreoffice_extension.sh
+    ```
 
-Go to **Tools** -> **Customize** -> **Keyboard** .
+4. **Setup Reload Shorcut**
 
-On the top right corner, select **LibreOffice**.
+    Open **LibreOffice**.
 
-Type **Shift + F7**. Alternatively scroll down until you see the shortcut key **Shift + F7**. Select it.
+    Go to **Tools** -> **Customize** -> **Keyboard** .
 
-In the search box under Functions type **Reload** (_Do not press enter otherwise the pop-up window will close_).
+    On the top right corner, select **LibreOffice**.
 
-Wait until you see **Reload** under Function box and click on it.
+    Type **Shift + F7**. Alternatively scroll down until you see the shortcut key **Shift + F7**. Select it.
 
-Click on the button **Modify**.
+    In the search box under Functions type **Reload** (_Do not press enter otherwise the pop-up window will close_).
 
-Click **OK**.
+    Wait until you see **Reload** under Function box and click on it.
+
+    Click on the button **Modify**.
+
+    Click **OK**.
