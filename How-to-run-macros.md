@@ -3,11 +3,11 @@
 
 Open **LibreOffice**.
 
-**Tools** -> **Macros** -> **Run Macro** .
+Go to **Tools** -> **Macros** -> **Run Macro** .
 
-Open the subfolders of **LibreOffice Macros** .
+Open the subfolders of **LibreOffice Macros**, by double clicking.
 
-Scroll until you find **anonymizer_extension** .
+Scroll until you find **anonymizer_extension** and **select it** .
 
 **Select** any of the macros previewed in the right box .
 
