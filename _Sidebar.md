@@ -17,4 +17,6 @@
 
   * [Installation](./LibreOffice-Extension-Installation)
 
+  * [How to run macros](./How-to-run-macros)
+
 ### [Future Work](./Future-Work)
