@@ -1,4 +1,4 @@
-## Installation
+## How to install LibreOffice Extension
 
 ### Prerequisites
 * Python 3.6 or later
@@ -10,7 +10,10 @@
 
     For help on installation you can check [this article](http://tipsonubuntu.com/2018/08/11/install-libreoffice-6-1-ubuntu-18-04-16-04/) explaining `How to Install LibreOffice 6.1 via PPA in Ubuntu`
 
+### Installation
+
 1. **Install the anonymizer package** _(Skip if it is already installed)_
+
 
     Check the [installation guide](Anonymizer-Installation).
 
