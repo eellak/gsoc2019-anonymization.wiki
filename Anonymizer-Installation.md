@@ -16,13 +16,13 @@
 
     ```
     cd gsoc2019-anonymization
-    pip3 install -r requirements_as_package.txt
+    sudo pip3 install -r requirements_as_package.txt
     ```
 
 3. **Install the package**
 
     ```
-    pip3 install --user dist/anonymizer-0.1.0.tar.gz
+    sudo pip3 install --user dist/anonymizer-0.1.0.tar.gz
     ```  
 
 
