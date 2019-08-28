@@ -16,7 +16,7 @@
 
     ```
     cd gsoc2019-anonymization
-    pip3 install -r requirments.txt
+    sudo pip3 install -r requirments.txt
     ```  
 
 3. **Start the server**
