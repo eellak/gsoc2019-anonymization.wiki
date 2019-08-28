@@ -19,7 +19,7 @@
 
 2. **Install the requirements**
     ```
-    pip3 install -r requirements_libreoffice.txt
+    sudo pip3 install -r requirements_libreoffice.txt
     ```
 
 3. **Install the macros**
