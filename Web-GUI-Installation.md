@@ -12,11 +12,11 @@
     git clone https://github.com/eellak/gsoc2019-anonymization.git
     ```
 
-2. **Install the requirments**
+2. **Install the requirements**
 
     ```
     cd gsoc2019-anonymization
-    sudo pip3 install -r requirments.txt
+    sudo pip3 install -r requirements.txt
     ```  
 
 3. **Start the server**
