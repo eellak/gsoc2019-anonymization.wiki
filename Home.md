@@ -1,7 +1,5 @@
 # Table of Contents
 
-#### Getting started
-
 ### [**Anonymizer**](./How-does-the-anonymizer-work)
 
   * [Installation](./Anonymizer-Installation)
