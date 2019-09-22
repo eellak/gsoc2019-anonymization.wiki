@@ -17,6 +17,7 @@
     ```
     cd gsoc2019-anonymization
     sudo pip3 install -r requirements_as_package.txt
+    sudo apt-get install odt2txt
     ```
 
 3. **Install the package**
