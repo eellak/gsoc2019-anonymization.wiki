@@ -23,7 +23,7 @@
 3. **Install the package**
 
     ```
-    sudo pip3 install --user dist/anonymizer-0.1.0.tar.gz
+    sudo -H python3.6 setup.py install
     ```  
 
 
